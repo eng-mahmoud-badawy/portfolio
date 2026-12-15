@@ -2,344 +2,281 @@
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>محمود بدوي | مهندس برمجيات ومطور ويب</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>محمود بدوي | مطوّر ويب ومهندس برمجيات</title>
+    <meta name="description" content="مطوّر ويب Full-Stack يبني مواقع وأنظمة حجز ولوحات تحكم لشركات السياحة والفنادق.">
+    <meta name="theme-color" content="#ffffff">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="محمود بدوي | مطوّر ويب ومهندس برمجيات">
+    <meta property="og:description" content="مواقع وأنظمة حجز ولوحات تحكم لشركات السياحة والفنادق.">
+    <meta property="og:image" content="https://eng-mahmoud-badawy.github.io/portfolio/img/og.jpg">
+    <link rel="icon" type="image/png" href="img/favicon.png">
+
+    <!-- يضبط اللغة والاتجاه قبل أول رسم للصفحة حتى لا يحدث وميض -->
+    <script>try{if(localStorage.getItem("lang")==="en"){var d=document.documentElement;d.lang="en";d.dir="ltr"}}catch(e){}</script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
+    <link rel="preload" as="image" href="img/mahmoud.webp" fetchpriority="high">
     <link rel="stylesheet" href="css/badawy.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="icon" type="image/png" href="photo/atqrj_IMG_٢٠٢٦٠٦١٥_٢٠١٧١٥.jpg.jpeg">
 </head>
 <body>
 
-    <div id="particles-js"></div>
+<!-- الأيقونات: SVG مدمجة بدل مكتبة خارجية لتخفيف الصفحة -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.4 5 5.1-1.3A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-3-.2-.3a8.2 8.2 0 1 1 6.9 3.8Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2l-.4-.3Z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8Z"/></symbol>
+    <symbol id="i-fb" viewBox="0 0 24 24"><path fill="currentColor" d="M14 8.5V6.8c0-.8.2-1.3 1.4-1.3H17V2.3A22 22 0 0 0 14.6 2C12.2 2 10.6 3.5 10.6 6.2v2.3H8v3.6h2.6V22H14v-9.9h2.7l.4-3.6H14Z"/></symbol>
+    <symbol id="i-tg" viewBox="0 0 24 24"><path fill="currentColor" d="m21.4 4.2-3.1 15c-.2 1-.9 1.3-1.8.8l-4.7-3.5-2.3 2.2c-.2.3-.5.5-1 .5l.3-4.8 8.8-8c.4-.3-.1-.5-.6-.2L6.2 13 1.6 11.6c-1-.3-1-1 .2-1.5L20.1 3c.9-.3 1.6.2 1.3 1.2Z"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><path fill="currentColor" d="M12 7.3a4.7 4.7 0 1 0 0 9.4 4.7 4.7 0 0 0 0-9.4Zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6Zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0ZM21.9 8c0-1.6-.4-3-1.6-4.2S17.6 2.2 16 2.1C14.4 2 9.6 2 8 2.1c-1.6 0-3 .4-4.2 1.6S2.2 6.4 2.1 8C2 9.6 2 14.4 2.1 16c0 1.6.4 3 1.6 4.2s2.6 1.6 4.2 1.7c1.7.1 6.4.1 8.1 0 1.6 0 3-.4 4.2-1.7 1.2-1.2 1.6-2.6 1.6-4.2.1-1.7.1-6.4 0-8Zm-2.1 9.9a3.3 3.3 0 0 1-1.8 1.9c-1.3.5-4.4.4-5.9.4s-4.6.1-5.9-.4a3.3 3.3 0 0 1-1.8-1.9c-.5-1.3-.4-4.4-.4-5.9s-.1-4.6.4-5.9A3.3 3.3 0 0 1 6.2 4.3c1.3-.5 4.4-.4 5.8-.4s4.6-.1 5.9.4a3.3 3.3 0 0 1 1.9 1.8c.5 1.3.4 4.4.4 5.9s.1 4.6-.4 5.9Z"/></symbol>
+    <symbol id="i-gh" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.6.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"/></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7Z"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3Z"/></g></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></g></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></g></symbol>
+    <symbol id="i-db" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></g></symbol>
+</svg>
 
-    <header>
-        <nav>
-            <div class="logo"><span style="color: #a855f7;">Engineer_</span> Mahmoud</div>
-            <ul>
-                <li><a href="#hero">الرئيسية</a></li>
-                <li><a href="#about">عني</a></li>
-                <li><a href="#skills">المهارات</a></li>
-                <li><a href="#projects">المشاريع</a></li>
-                <li><a href="#platforms">تواصل معي</a></li>
-            </ul>
+<a class="skip" href="#main" data-i18n="nav.skip">انتقل إلى المحتوى</a>
+
+<header class="site-header">
+    <div class="wrap bar">
+        <a class="brand" href="#top" data-i18n="brand">م. محمود بدوي</a>
+
+        <nav id="nav" class="nav" aria-label="القائمة الرئيسية" data-i18n-aria="nav.aria">
+            <a href="#about" data-i18n="nav.about">نبذة</a>
+            <a href="#skills" data-i18n="nav.skills">المهارات</a>
+            <a href="#projects" data-i18n="nav.projects">الأعمال</a>
+            <a href="#reviews" data-i18n="nav.reviews">الآراء</a>
+            <a href="#contact" data-i18n="nav.contact">تواصل معي</a>
         </nav>
-    </header>
 
-    <main>
-        <section id="hero">
-            <div class="hero-container">
-                <div class="hero-img-box">
-                    <img src="photo/atqrj_IMG_٢٠٢٦٠٦١٥_٢٠١٧١٥.jpg.jpeg" alt="محمود بدوي" class="hero-profile-img">
-                </div>
-                <div class="hero-content">
-                    <h1>أهلاً بك، أنا <span class="highlight">محمود بدوي</span></h1>
-                    <p class="hero-subtitle">Full-Stack Developer & Computer Science Engineer</p>
-                    <div class="cta-buttons">
-                        <a href="#projects" class="btn primary">تصفح مشاريعي <i class="fas fa-arrow-left"></i></a>
-                        <a href="#platforms" class="btn secondary">تواصل معي الان <i class="fas fa-comments"></i></a>
-                    </div>
-                </div>
-            </div>
-        </section>
+        <button type="button" id="langBtn" class="lang-btn" lang="en" aria-label="Switch to English">
+            <svg class="ico" aria-hidden="true"><use href="#i-globe"/></svg>
+            <span id="langLabel">English</span>
+        </button>
 
-        <section id="about" class="reveal">
-            <h2>عني</h2>
-            <div class="about-box">
-                <p>
-                    أنا <strong>محمود بدوي</strong>، مبرمج ويب Full-Stack وطالب حاسبات ومعلومات في <strong>الجامعة العربية المفتوحة (AOU)</strong>. 
-                    بركز بشكل أساسي على بناء الأنظمة والمواقع الخاصة من الصفر بكود نضيف وسريع يناسب البيزنس الحقيقي والتأسيس البرمجي الصح لموقعك.
-                </p>
-            </div>
-        </section>
-
-        <section id="skills" class="reveal">
-            <h2>المهارات التقنية</h2>
-            <div class="skills-container">
-                <div class="skill-category system-featured">
-                    <div class="icon-box system-icon"><i class="fas fa-cubes"></i></div>
-                    <h3>الأنظمة والمنصات الكاملة</h3>
-                    <p>بناء وهندسة تطبيقات ويب متكاملة من الصفر (منصات تعليمية، أنظمة حجز رقمية، لوحات تحكم ديناميكية) تربط الواجهات بقواعد بيانات قوية ومؤمنة.</p>
-                </div>
-                <div class="skill-category">
-                    <div class="icon-box frontend-icon"><i class="fab fa-html5"></i> <i class="fab fa-css3-alt"></i> <i class="fab fa-js"></i></div>
-                    <h3>تطوير الواجهات (Front-End)</h3>
-                    <p>تصميم واجهات مستخدم احترافية وسلسة، مع ضبط التجاوب الكامل والحركات الانسيابية لتوفير أفضل تجربة تصفح.</p>
-                </div>
-                <div class="skill-category">
-                    <div class="icon-box backend-icon"><i class="fab fa-php"></i> <i class="fas fa-database"></i></div>
-                    <h3>البرمجة الخاصة وقواعد البيانات</h3>
-                    <p>بناء سيرفرات سريعة ومعالجة بيانات آمنة باستخدام PHP و MySQL مع حماية قواعد البيانات وهيكلتها بشكل سليم.</p>
-                </div>
-            </div>
-        </section>
-
-        <section id="projects" class="projects-section">
-            <div class="section-title-container">
-                <h2 class="section-title">المشاريع المنفذة والجديدة</h2>
-                <p class="section-subtitle">أبرز الأعمال والتطبيقات التي تم بناؤها أو الجاري تطويرها حالياً</p>
-            </div>
-
-            <div class="projects-grid">
-                
-                <!-- مشروع 1: Eden on the Nile -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="photo/Screenshot from 2026-06-30 03-16-52.webp" alt="Eden on the Nile">
-                    </div>
-                    <div class="project-info">
-                        <h3 class="project-card-title">Eden on the Nile</h3>
-                        <p class="project-card-desc">نظام متكامل فرونت اند وباك اند لفندق بكل الانظمه المطلوبه ب سيستم حجز كامل ولوحه تحكم خاصه بالادمن للتحكم ف الاسعار و اداره الحجوزات والعديد من التحكمات ف الموقع.</p>
-                        <div class="project-tags">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                            <span>PHP</span>
-                        </div>
-                        <div class="project-actions">
-                            <a href="https://edenonthenile.com/" target="_blank" class="project-btn-primary">
-                                <i class="fas fa-external-link-alt"></i> معاينة حية
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- مشروع 2: Sky Path Travel -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="photo/Screenshot from 2026-06-30 03-17-23.webp" alt="Sky Path Travel">
-                    </div>
-                    <div class="project-info">
-                        <h3 class="project-card-title">Sky Path Travel</h3>
-                        <p class="project-card-desc">موقع الكتروني لشركه سياحه ورحلات بسيستم كامل لحجز من خلال الموقع وصفحه مخصصه بالادمن للتحكم ف الرحلات والحجوزات.</p>
-                        <div class="project-tags">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                        </div>
-                        <div class="project-actions">
-                            <a href="https://skypath-travel.com/" target="_blank" class="project-btn-primary">
-                                <i class="fas fa-external-link-alt"></i> معاينة حية
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- مشروع 3: AI2TEN Limited (جاري العمل عليه) -->
-                <div class="project-card wip-card">
-                    <div class="project-image">
-                        <img src="photo/Screenshot 2026-09-07 135800.webp" alt="AI2TEN Limited">
-                    </div>
-                    <div class="project-info">
-                        <h3 class="project-card-title">AI2TEN Limited</h3>
-                        <p class="project-card-desc">منصة رقمية متكاملة للخدمات والحلول البرمجية (الموقع قيد التحديث والتطوير المستمر حالياً).</p>
-                        
-
-                        <div class="project-tags">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                            <span>PHP</span>
-                        </div>
-                        <div class="project-actions">
-                            <a href="https://ai2tenlimted.com/" target="_blank" class="project-btn-primary wip-btn">
-                                <i class="fas fa-external-link-alt"></i> معاينة الموقع الحالي
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- مشروع 4: Sun Gate Tours Egypt (جاري العمل عليه) -->
-                <div class="project-card wip-card">
-                    <div class="project-image">
-                        <span class="wip-badge"><i class="fas fa-tools"></i> جاري العمل عليه</span>
-                        <img src="photo/Screenshot from 2026-08-06 00-33-46.png" alt="Sun Gate Tours Egypt">
-                    </div>
-                    <div class="project-info">
-                        <h3 class="project-card-title">Sun Gate Tours Egypt</h3>
-                        <p class="project-card-desc">منصة وسياحة ورحلات متكاملة لحجز الرحلات والتورز داخل مصر (قيد البرمجة والتطوير).</p>
-                        
-                        <div class="wip-warning-box">
-                            <i class="fas fa-exclamation-triangle"></i>
-                            <span>تنبيه: هذا الموقع تحت الإنشاء والتطوير حالياً، قد توجد بعض المشاكل أوالأخطاء المؤقتة أثناء التصفح.</span>
-                        </div>
-
-                        <div class="project-tags">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                            <span>PHP</span>
-                        </div>
-                        <div class="project-actions">
-                            <a href="https://sungatetoursegypt.com/" target="_blank" class="project-btn-primary wip-btn">
-                                <i class="fas fa-external-link-alt"></i> معاينة الموقع الحالي
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- ================= سيكشن التعليقات ================= -->
-        <section class="portfolio-comments-section">
-            <div class="comments-wrapper">
-                <div class="comments-title">
-                    <span class="badge-premium">آراء الزوار</span>
-                    <h3>لوحة آراء وتقييمات العملاء</h3>
-                    <p class="premium-subtitle">شاركني رأيك أو استفسارك حول خدمات تطوير المواقع والتطبيقات</p>
-                </div>
-
-                <form id="commentForm" class="comment-form-box">
-                    <div class="input-group">
-                        <input type="text" id="visitorName" placeholder="إسمك الكريم..." required>
-                    </div>
-                    <div class="input-group">
-                        <textarea id="visitorMessage" rows="4" placeholder="اكتب تعليقك هنا  " required></textarea>
-                    </div>
-                    <button type="submit" id="submitBtn">
-                        <span>نشر التعليق الخاص بك</span>
-                        <svg viewBox="0 0 24 24" class="btn-icon"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
-                    </button>
-                </form>
-
-                <div id="commentsContainer" class="comments-display-list">
-                    <div class="single-comment-card dummy-card">
-                        <div class="comment-header">
-                            <span class="comment-user-name">محمود بدوي (تجربة)</span>
-                            <span class="comment-date">اليوم</span>
-                        </div>
-                        <p class="comment-text">هنا هتظهر تعليقات عملائك وزوار موقعك بشكل تلقائي ومنظم جداً أول ما نربط قاعدة البيانات!</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="platforms" class="contact-buttons-section reveal">
-            <div class="section-title-container">
-                <h2>تواصل معي</h2>
-                <div class="phone-display-wrapper">
-                    <a href="tel:+201004885895" class="phone-direct-btn">
-                        <i class="fas fa-phone-alt"></i> رقم الهاتف المباشر: <span>01004885895</span>
-                    </a>
-                </div>
-            </div>
-
-            <div class="contact-buttons-grid">
-                <a href="https://wa.me/201004885895" target="_blank" class="luxury-action-btn whatsapp-action">
-                    <i class="fab fa-whatsapp"></i>
-                    <span>WhatsApp</span>
-                </a>
-                <a href="https://www.facebook.com/profile.php?id=100090833720347" target="_blank" class="luxury-action-btn facebook-page-action">
-                    <i class="fas fa-flag"></i>
-                    <span>صفحة Facebook</span>
-                </a>
-                <a href="https://www.facebook.com/mahmoud.badawy.298069" target="_blank" class="luxury-action-btn facebook-personal-action">
-                    <i class="fab fa-facebook-f"></i>
-                    <span>بروفايل Facebook</span>
-                </a>
-                <a href="https://t.me/badawy_113" target="_blank" class="luxury-action-btn telegram-action">
-                    <i class="fab fa-telegram-plane"></i>
-                    <span>Telegram</span>
-                </a>
-                <a href="https://instagram.com/badawy_113" target="_blank" class="luxury-action-btn instagram-action">
-                    <i class="fab fa-instagram"></i>
-                    <span>Instagram</span>
-                </a>
-                <a href="https://github.com/eng-mahmoud-badawy" target="_blank" class="luxury-action-btn github-action">
-                    <i class="fab fa-github"></i>
-                    <span>GitHub</span>
-                </a>
-            </div>
-        </section>
-    </main>
-
-    <div class="portfolio-credit-box reveal">
-        <p><i class="fas fa-code"></i> هل أعجبتك سلاسة هذا الموقع؟</p>
-        <span>هذا الموقع تم تصميمه وتطوير واجهاته بالكامل برمجياً بواسطتي. يمكنني بناء موقع خاص لعملك بنفس الكفاءة والأداء الفخم!</span>
+        <button type="button" id="menuBtn" class="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="القائمة" data-i18n-aria="nav.menu">
+            <svg class="ico ico-open" aria-hidden="true"><use href="#i-menu"/></svg>
+            <svg class="ico ico-close" aria-hidden="true"><use href="#i-close"/></svg>
+        </button>
     </div>
+</header>
 
-    <footer>
-        <p>جميع الحقوق محفوظة © 2026 | تم التطوير بواسطة مهندس محمود بدوي</p>
-    </footer>
+<main id="main">
 
-    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
-    <script src="js/badawy.js"></script>
-    <script type="module">
-        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js";
-        import { getDatabase, ref, push, onValue } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-database.js";
+    <!-- ===== الواجهة الرئيسية ===== -->
+    <section id="top" class="hero">
+        <div class="wrap hero-grid">
+            <div class="hero-copy">
+                <p class="role" data-i18n="hero.role">مهندس برمجيات ومطوّر ويب Full-Stack</p>
+                <h1 data-i18n="hero.title">مواقع وأنظمة حجز متكاملة لشركات السياحة والفنادق</h1>
+                <p class="lead" data-i18n="hero.lead">أصمّم وأبرمج كل مشروع من الصفر، بكود نظيف وسريع وآمن، مع لوحة تحكم تتيح لك إدارة موقعك بسهولة.</p>
+                <div class="actions">
+                    <a class="btn btn-primary" href="#projects"><span data-i18n="hero.cta1">استعرض الأعمال</span></a>
+                    <a class="btn btn-outline" href="#contact"><span data-i18n="hero.cta2">تواصل معي</span></a>
+                </div>
+                <p class="edu" data-i18n="hero.edu">طالب حاسبات ومعلومات بالجامعة العربية المفتوحة (AOU)</p>
+            </div>
+            <figure class="portrait">
+                <img src="img/mahmoud.webp" alt="المهندس محمود بدوي" data-i18n-alt="hero.alt" width="600" height="780" fetchpriority="high">
+            </figure>
+        </div>
+    </section>
 
-        const firebaseConfig = {
-            apiKey: "AIzaSyDCuv6hvEsGtAceLrjiqF2WTYVQlqP_iM4",
-            authDomain: "portfolio-comments-daa5e.firebaseapp.com",
-            databaseURL: "https://portfolio-comments-daa5e-default-rtdb.firebaseio.com",
-            projectId: "portfolio-comments-daa5e",
-            storageBucket: "portfolio-comments-daa5e.firebasestorage.app",
-            messagingSenderId: "4252694929",
-            appId: "1:4252694929:web:188950f43d308f07854238",
-            measurementId: "G-T9SBY7FSY3"
-        };
+    <!-- ===== نبذة + المهارات ===== -->
+    <section id="about" class="band">
+        <div class="wrap">
+            <div class="about">
+                <h2 data-i18n="about.title">نبذة</h2>
+                <p data-i18n="about.text">أنا محمود بدوي، مبرمج ويب Full-Stack وطالب حاسبات ومعلومات بالجامعة العربية المفتوحة. أركّز على بناء المواقع والأنظمة الخاصة من الصفر بكود نظيف وسريع، يناسب احتياجات العمل الحقيقية ويقوم على أساس برمجي سليم.</p>
+            </div>
 
-        const app = initializeApp(firebaseConfig);
-        const db = getDatabase(app);
+            <div id="skills" class="skills-block">
+                <h2 data-i18n="skills.title">المهارات التقنية</h2>
+                <div class="skills">
+                    <article class="skill">
+                        <span class="skill-icon"><svg class="ico" aria-hidden="true"><use href="#i-layers"/></svg></span>
+                        <h3 data-i18n="skills.s1.title">الأنظمة والمنصات المتكاملة</h3>
+                        <p data-i18n="skills.s1.text">تطوير تطبيقات ويب متكاملة من الصفر، مثل أنظمة الحجز الرقمية والمنصات التعليمية ولوحات التحكم الديناميكية، مرتبطة بقواعد بيانات آمنة.</p>
+                    </article>
+                    <article class="skill">
+                        <span class="skill-icon"><svg class="ico" aria-hidden="true"><use href="#i-monitor"/></svg></span>
+                        <h3 data-i18n="skills.s2.title">تطوير الواجهات (Front-End)</h3>
+                        <p data-i18n="skills.s2.text">واجهات مستخدم احترافية وسلسة، متجاوبة مع جميع الأجهزة، لتجربة تصفح مريحة وواضحة.</p>
+                    </article>
+                    <article class="skill">
+                        <span class="skill-icon"><svg class="ico" aria-hidden="true"><use href="#i-db"/></svg></span>
+                        <h3 data-i18n="skills.s3.title">البرمجة الخلفية وقواعد البيانات</h3>
+                        <p data-i18n="skills.s3.text">خوادم سريعة ومعالجة آمنة للبيانات باستخدام PHP وMySQL، مع تنظيم قواعد البيانات وحمايتها.</p>
+                    </article>
+                </div>
+                <div class="tools">
+                    <span class="tools-label" data-i18n="skills.tools">الأدوات</span>
+                    <ul class="chips">
+                        <li>HTML</li><li>CSS</li><li>JavaScript</li><li>PHP</li><li>MySQL</li><li>Firebase</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
 
-        const commentsContainer = document.getElementById('commentsContainer');
-        const commentForm = document.getElementById('commentForm');
-        const submitBtn = document.getElementById('submitBtn');
+    <!-- ===== الأعمال ===== -->
+    <section id="projects" class="section">
+        <div class="wrap">
+            <div class="section-head">
+                <h2 data-i18n="projects.title">الأعمال المنفّذة</h2>
+                <p data-i18n="projects.sub">مواقع منشورة وتعمل حالياً، يمكنك زيارتها ومعاينتها مباشرة.</p>
+            </div>
 
-        const commentsRef = ref(db, 'portfolio_comments');
-
-        onValue(commentsRef, (snapshot) => {
-            commentsContainer.innerHTML = '';
-            const data = snapshot.val();
-            
-            if (!data) {
-                commentsContainer.innerHTML = '<div class="comment-loading" style="text-align:center; color:#64748b;">لا توجد تعليقات بعد، كن أول من يترك بصمته الفاخرة!</div>';
-                return;
-            }
-            
-            const sortedComments = Object.values(data).sort((a, b) => b.timestamp - a.timestamp);
-            
-            sortedComments.forEach((comment) => {
-                const date = comment.timestamp ? new Date(comment.timestamp).toLocaleDateString('ar-EG', {hour: '2-digit', minute:'2-digit'}) : '';
-                
-                commentsContainer.innerHTML += `
-                    <div class="single-comment-card">
-                        <div class="comment-header">
-                            <span class="comment-user-name">${comment.name}</span>
-                            <span class="comment-date">${date}</span>
-                        </div>
-                        <p class="comment-text">${comment.text}</p>
+            <div class="grid">
+                <!-- Eden on the Nile -->
+                <article class="card">
+                    <a class="thumb" href="https://edenonthenile.com/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                        <span class="chrome"><i></i><i></i><i></i><span>edenonthenile.com</span></span>
+                        <span class="frame"><img src="img/eden.webp" alt="" loading="lazy" width="1200" height="675"></span>
+                    </a>
+                    <div class="card-body">
+                        <p class="kind" data-i18n="p.eden.kind">فنادق وضيافة</p>
+                        <h3>Eden on the Nile</h3>
+                        <p class="desc" data-i18n="p.eden.desc">نظام متكامل لفندق على البر الغربي بالأقصر، بواجهة أمامية وخلفية: حجز غرف إلكتروني، ولوحة تحكم لإدارة الأسعار والحجوزات وإعدادات الموقع.</p>
+                        <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>PHP</li></ul>
+                        <a class="visit" href="https://edenonthenile.com/" target="_blank" rel="noopener noreferrer"><span data-i18n="projects.visit">زيارة الموقع</span><svg class="ico" aria-hidden="true"><use href="#i-out"/></svg></a>
                     </div>
-                `;
-            });
-        });
+                </article>
 
-        commentForm.addEventListener('submit', async (e) => {
-            e.preventDefault();
-            const nameInput = document.getElementById('visitorName');
-            const messageInput = document.getElementById('visitorMessage');
+                <!-- Sky Path Travel -->
+                <article class="card">
+                    <a class="thumb" href="https://skypath-travel.com/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                        <span class="chrome"><i></i><i></i><i></i><span>skypath-travel.com</span></span>
+                        <span class="frame"><img src="img/skypath.webp" alt="" loading="lazy" width="1200" height="675"></span>
+                    </a>
+                    <div class="card-body">
+                        <p class="kind" data-i18n="p.sky.kind">سياحة ورحلات</p>
+                        <h3>Sky Path Travel</h3>
+                        <p class="desc" data-i18n="p.sky.desc">موقع لشركة سياحة ورحلات بنظام حجز كامل عبر الموقع، وصفحة إدارة مخصصة للتحكم في الرحلات والحجوزات.</p>
+                        <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+                        <a class="visit" href="https://skypath-travel.com/" target="_blank" rel="noopener noreferrer"><span data-i18n="projects.visit">زيارة الموقع</span><svg class="ico" aria-hidden="true"><use href="#i-out"/></svg></a>
+                    </div>
+                </article>
 
-            submitBtn.disabled = true;
-            const originalText = submitBtn.innerHTML;
-            submitBtn.innerHTML = '<span>جاري الإرسال الفاخر...</span>';
+                <!-- AI2TEN -->
+                <article class="card">
+                    <a class="thumb" href="https://ai2tenlimted.com/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                        <span class="chrome"><i></i><i></i><i></i><span>ai2tenlimted.com</span></span>
+                        <span class="frame"><img src="img/ai2ten.webp" alt="" loading="lazy" width="1200" height="621"></span>
+                    </a>
+                    <div class="card-body">
+                        <p class="kind" data-i18n="p.ai.kind">منصات رقمية</p>
+                        <h3>AI2TEN Limited</h3>
+                        <p class="desc" data-i18n="p.ai.desc">منصة رقمية متكاملة في مجال الأصول الرقمية، مدعومة بالذكاء الاصطناعي.</p>
+                        <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>PHP</li></ul>
+                        <a class="visit" href="https://ai2tenlimted.com/" target="_blank" rel="noopener noreferrer"><span data-i18n="projects.visit">زيارة الموقع</span><svg class="ico" aria-hidden="true"><use href="#i-out"/></svg></a>
+                    </div>
+                </article>
 
-            try {
-                await push(commentsRef, {
-                    name: nameInput.value,
-                    text: messageInput.value,
-                    timestamp: Date.now()
-                });
-                
-                nameInput.value = '';
-                messageInput.value = '';
-            } catch (error) {
-                console.error("Error adding comment: ", error);
-                alert("حدث خطأ أثناء إرسال تعليقك، حاول مرة أخرى يا هندسة.");
-            } finally {
-                submitBtn.disabled = false;
-                submitBtn.innerHTML = originalText;
-            }
-        });
-    </script>
+                <!-- Ovia Tours (يظهر اسم الموقع إلى أن تُضاف صورة img/ovia.webp) -->
+                <article class="card">
+                    <a class="thumb" href="https://ovia-tours.com/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                        <span class="chrome"><i></i><i></i><i></i><span>ovia-tours.com</span></span>
+                        <span class="frame tile tile-ovia">
+                            <span class="tile-name">Ovia Tours</span>
+                            <img src="img/Screenshot 2026-12-13 175657.webp" alt="" loading="lazy" width="1200" height="675" onerror="this.remove()">
+                        </span>
+                    </a>
+                    <div class="card-body">
+                        <p class="kind" data-i18n="p.ovia.kind">سياحة ونقل</p>
+                        <h3>Ovia Tours</h3>
+                        <p class="desc" data-i18n="p.ovia.desc">موقع لشركة سياحة تقدّم خدمات النقل بأسطول سيارات وجولات سياحية في عدد من المحافظات المصرية.</p>
+                        <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>PHP</li></ul>
+                        <a class="visit" href="https://ovia-tours.com/" target="_blank" rel="noopener noreferrer"><span data-i18n="projects.visit">زيارة الموقع</span><svg class="ico" aria-hidden="true"><use href="#i-out"/></svg></a>
+                    </div>
+                </article>
+
+                <!-- Sun Gate Tours (يظهر اسم الموقع إلى أن تُضاف صورة img/sungate.webp) -->
+                <article class="card">
+                    <a class="thumb" href="https://sungatetoursegypt.com/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                        <span class="chrome"><i></i><i></i><i></i><span>sungatetoursegypt.com</span></span>
+                        <span class="frame tile tile-sungate">
+                            <span class="tile-name">Sun Gate Tours</span>
+                            <img src="img/Screenshot 2026-12-13 175610.webp" alt="" loading="lazy" width="1200" height="675" onerror="this.remove()">
+                        </span>
+                    </a>
+                    <div class="card-body">
+                        <p class="kind" data-i18n="p.sun.kind">سياحة داخل مصر</p>
+                        <h3>Sun Gate Tours Egypt</h3>
+                        <p class="desc" data-i18n="p.sun.desc">منصة سياحية متكاملة لحجز الرحلات والجولات داخل مصر.</p>
+                        <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>PHP</li></ul>
+                        <a class="visit" href="https://sungatetoursegypt.com/" target="_blank" rel="noopener noreferrer"><span data-i18n="projects.visit">زيارة الموقع</span><svg class="ico" aria-hidden="true"><use href="#i-out"/></svg></a>
+                    </div>
+                </article>
+
+                <!-- بطاقة دعوة للتواصل -->
+                <article class="card card-cta">
+                    <h3 data-i18n="cta.title">مشروعك القادم</h3>
+                    <p data-i18n="cta.text">هل لديك فكرة لموقع أو نظام حجز؟ لنبدأ بمناقشتها.</p>
+                    <a class="btn btn-light" href="#contact"><span data-i18n="cta.btn">ابدأ المحادثة</span></a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== الآراء (متصلة بقاعدة بيانات Firebase) ===== -->
+    <section id="reviews" class="band">
+        <div class="wrap reviews">
+            <div class="reviews-form">
+                <h2 data-i18n="reviews.title">آراء العملاء والزوار</h2>
+                <p class="sub" data-i18n="reviews.sub">شاركنا رأيك أو استفسارك حول الخدمات، وسيظهر هنا لجميع الزوار.</p>
+                <form id="commentForm" class="form" novalidate>
+                    <label for="visitorName" data-i18n="reviews.name">الاسم</label>
+                    <input type="text" id="visitorName" maxlength="60" autocomplete="name" required>
+                    <label for="visitorMessage" data-i18n="reviews.message">رأيك أو استفسارك</label>
+                    <textarea id="visitorMessage" rows="4" maxlength="1000" required></textarea>
+                    <button type="submit" id="submitBtn" class="btn btn-primary">
+                        <span data-i18n="reviews.submit">نشر الرأي</span>
+                        <svg class="ico flip-rtl" aria-hidden="true"><use href="#i-send"/></svg>
+                    </button>
+                    <p id="formStatus" class="status" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+            <div id="commentsContainer" class="comments" aria-live="polite">
+                <p class="comments-note" data-i18n="reviews.loading">جارٍ تحميل الآراء…</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== التواصل ===== -->
+    <section id="contact" class="contact">
+        <div class="wrap">
+            <h2 data-i18n="contact.title">تواصل معي</h2>
+            <p class="contact-text" data-i18n="contact.text">لديك مشروع أو فكرة؟ راسلني على واتساب أو اتصل بي مباشرة، وسأرد عليك بالتفاصيل والتكلفة.</p>
+            <a class="phone" href="tel:+201091217166" dir="ltr"><span data-i18n="contact.phone">010 9121 7166</span></a>
+            <div class="actions actions-center">
+                <a class="btn btn-light" href="https://wa.me/201091217166" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="contact.wa">واتساب</span></a>
+                <a class="btn btn-ghost" href="tel:+201091217166"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span data-i18n="contact.call">اتصال مباشر</span></a>
+            </div>
+            <ul class="socials">
+                <li><a href="https://www.facebook.com/profile.php?id=100090833720347" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-fb"/></svg><span data-i18n="contact.fbpage">صفحة فيسبوك</span></a></li>
+                <li><a href="https://www.facebook.com/mahmoud.badawy.298069" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-fb"/></svg><span data-i18n="contact.fbprofile">الحساب الشخصي على فيسبوك</span></a></li>
+                <li><a href="https://t.me/badawy_113" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-tg"/></svg><span data-i18n="contact.tg">تيليجرام</span></a></li>
+                <li><a href="https://instagram.com/badawy_113" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-ig"/></svg><span data-i18n="contact.ig">إنستجرام</span></a></li>
+                <li><a href="https://github.com/eng-mahmoud-badawy" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-gh"/></svg><span>GitHub</span></a></li>
+            </ul>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="wrap">
+        <p data-i18n="footer.note">هذا الموقع من تصميمي وبرمجتي بالكامل. إن أعجبك مستواه، يسعدني أن أبني لك موقعاً بنفس الجودة.</p>
+        <p class="copy" data-i18n="footer.copy">© 2026 المهندس محمود بدوي. جميع الحقوق محفوظة.</p>
+    </div>
+</footer>
+
+<script src="js/badawy.js" defer></script>
 </body>
 </html>
